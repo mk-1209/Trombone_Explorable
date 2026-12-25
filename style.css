@@ -1,0 +1,54 @@
+section{
+    border: 1px solid black;
+    padding: 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 0;
+
+}
+
+h2{
+    text-align: center;
+    padding: 7px;
+}
+table,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+td,th{
+    padding: 3px;
+}
+
+p{
+    text-align: center;
+    border: 1px solid black;
+    padding: 5px 5px 1px 5px;
+}
+
+.note, .note li{
+    font-size: 0.9em;
+    color: slategray;
+    list-style: none;
+    
+}
+
+.side-by-side{
+    display: flex;
+    flex-direction: row;
+    border: 1px solid black;
+}
+
+.side-by-side p{
+    margin:3px;
+}
+
+.extra-info{
+    border-left: 1px solid black;
+}
+
+.main-info{
+    display: flex;
+    flex-direction: column;
+}
