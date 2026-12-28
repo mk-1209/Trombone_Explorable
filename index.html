@@ -5,56 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explorable</title>
     <link rel="stylesheet" href="style.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
 </head>
 <body>
     <header>
+        <div id="info-container"></div>
         <h1>Let's Play Trombone!</h1>
         <p>Hover and select boxes to learn about and play the trombone.</p>
+        </div>
+        <div id="button-container">
+            <a href="#">
+                <i class="fa-solid fa-arrow-down-long"></i>
+            </a>
+        </div>
+
     </header>
     <main>
-        <section id="interactive">
-            <div>
-                <img alt="The trombone image will go here">
+        <section id="slide-section">
+            <h2> The slide </h2>
+            <div class="info">
+                <p>
+                The most recognizable part of any trombone is the slide; rather than use valves or keys like the other winds,
+                trombonists change notes primarily through physically extending and shortening their instrument.
+                </p>
+                <p>
+                There are 7 positions on most trombones, and this guide focuses on the most common: the tenor.
+                Because everyone's <a href="#" class="reference-tag">embouchure</a> and trombone slightly varies, there is no definitive position, but below are the rough positions.
+                </p>
             </div>
-        </section>
-        <section>
-            <h2>---------- The slide ----------</h2>
-            <p>
-            The most recognizable part of any trombone is the slide; rather than use valves or keys like the other winds,
-            trombonists change notes primarily through physically extending and shortening their instrument.
-            <br>
-            There are 7 positions on most trombones, and this guide focuses on the most common: the tenor.
-            Because everyone's <a href="#" class="reference-tag">embosure</a> and trombone slightly varies, there is no definitive position, but below are the rough positions.
-            </p>
             <table>
                 <tr>
                     <th>
                         
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 1
                     </th>
                     <th>
                         Position 2
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 3
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 4
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 5
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 6
                     </th>
-                    <th>
+                    <th scope="col">
                         Position 7
                     </th>
                 </tr>
                 <tr>
-                    <th>Partial 1</th>
+                    <th scope="row">Partial 1</th>
                     <td>Bb(2)</td>
                     <td>A(2)</td>
                     <td>Ab(2)</td>
@@ -64,7 +74,7 @@
                     <td>E(2)</td>
                 </tr>
                 <tr>
-                    <th>Partial 2</th>
+                    <th scope="row">Partial 2</th>
                     <td>F(3)</td>
                     <td>E(3)</td>
                     <td>Eb(3)</td>
@@ -74,7 +84,7 @@
                     <td>B(2)</td>
                 </tr>
                 <tr>
-                    <th>Partial 3</th>
+                    <th scope="row">Partial 3</th>
                     <td>Bb(3)</td>
                     <td>A(3)</td>
                     <td>Ab(3)</td>
@@ -84,7 +94,7 @@
                     <td>E(3)</td>
                 </tr>
                 <tr>
-                    <th>Partial 4</th>
+                    <th scope="row">Partial 4</th>
                     <td>D(4)</td>
                     <td>Db(4)</td>
                     <td>C(4)</td>
@@ -94,7 +104,7 @@
                     <td>Ab(3)</td>
                 </tr>
                 <tr>
-                    <th>Partial 5</th>
+                    <th scope="row">Partial 5</th>
                     <td>F(4)</td>
                     <td>E(4)</td>
                     <td>Eb(4)</td>
@@ -106,38 +116,64 @@
                 </tr>
             </table>
                 <ul class="note"> 
-                    <li>- Also, while how i've chosen to refer to each partial isn't official, they are based off of pitch and the order of when most players learn </li>
+                    <li>*Also, while how i've chosen to refer to each partial isn't official, they are based off of pitch and the order of when most players learn </li>
                     <li>*More about partials below</li>
                     <li>*Also keep in mind that there are far more partials then just these (both above and below!), but i've chosen to just provide the most common as to avoid bombarding the page with an excess of information</li>
                 </ul>
         </section>
-        <section>
-            <h2>---------- Cool, but how do I change partials? ----------</h2>
-            <h3>What are partials</h3>
-            <p>If you're familiar with brass playing, you'll know what they are, and there's not really much of a difference between all the other members of the brass family, except that maybe, the trombone partials are pretty easy to get the hang of (sorry french horn players).
-            </p>
+        <section id="partial-section">
+            <h2> Cool, but how do I change partials? </h2>
+                <h3>What are partials?</h3>
+                    <div class="info">
+                        <p>
+                            If you're familiar with brass playing, you'll know what they are, and there's not really much of a difference between all the other members of the brass family, except that maybe, the trombone partials are pretty easy to get the hang of (sorry french horn players).
+                        </p>
+                    <p>
+                         Any instrument is basically an extension of your own self, and it doesn't nessesarily make the sound - it alters and amplifies it. So what really makes the sound? Its your lips and your air, but for this explorable, we'll mainly focus on the lips and only touch on the air aspects of playing.
+                    </p>
+                </div>
+                <!-- <div class='side-by-side' class="info">
+                    <div class="main-info"> -->
+                    <p>
+                        So us trombonists sit right in the middle in levels of tension when it comes to keeping our mouth corners tight. Most of us (or at least me) learned to mouth/hum the letter 'M,' then firmly lock down the corners, so you have kind of a frown (if you've never done this, holding this position for a while should feel like a light workout).
+                    </p>
+                    <!-- </div> -->
+                        <!-- <div class="extra-info">
+                            <img alt="photo of embosure">
+                        </div>
+                    </div> -->
+                <h3>
+                    Changing Partials
+                </h3>
+            <div>
+            <p>Depending on how fast your airstream flows, and tight your corners are, you can change which partial you're in, and access a different set of notes (kinda like changing your load out, or your hotbar for all you minecraft players).</p>
             <p>
-            Any instrument is basically an extension of your own self, and it doesn't nessesarily make the sound - it alters and amplifies it. So what really makes the sound? Its your lips and your air, but for this explorable, we'll mainly focus on the <a href="#" class="reference-tag">lips</a> and only touch on the air aspects of playing.
+                Now it's important to note that these two are not independent variables that independentally affect your partial, but rather their relationship to each other, as changing just the airflow can change volume, while how tight your corners are can change your tone (or even stop you from playing).
+                The best way to think about this is how they interact to affect your lip's ability to vibrate (I'm no scientist so take this with a grain of salt, but I belive this is what makes the inital vibrations which ultimately are altered to produce the sound that comes out of the trombone). The looser the lips and slower the air, the slower the buzz and therefore a slower frequency and therefore a lower note - and vice versa (at least that's how I think it works - again, I'm no scientist).
             </p>
-            <div class='side-by-side'>
-                <div class="main-info">
-                <p>
-                    So us trombonists (and all brass players - they're just slightly different) sit right in the middle in levels of tension when it comes to keeping our mouth corners tight. Most of us (or at least me) learned to mouth/hum the letter 'M,' then firmly lock down the corners, so you have kind of a frown (if you've never done this, holding this position for a while should feel like a light workout).
-                </p>
-             </div>
-                <div class="extra-info">
-                    <img alt="photo of embosure">
+            </div>
+        </section>
+        <section id="interactive-section">
+            <h2>Time to Play!</h2>
+            <div id="interactive-image">
+                <img src="Trombone_Bell-transparent.png" alt="Trombone Bell" class="interactive-component" id="trombone-bell">
+                <img src="Trombone_Body-transparent.png" alt="Trombone Body" class="interactive-component" id="trombone-body">
+                <img src="Trombone_Slide-transparent.png" alt="Trombone Slide" class="interactive-component" id="trombone-slide">
+                <div id="partial-button-group">
+                    <button onclick="partial_one()" id='partial-1'>Partial 1</button>
+                    <button onclick="partial_two()" id='partial-2'>Partial 2</button>
+                    <button onclick="partial_three()" id='partial-3'>Partial 3</button>
+                    <button onclick="partial_four()" id='partial-4'>Partial 4</button>
+                    <button onclick="partial_five()" id='partial-5'>Partial 5</button>
                 </div>
             </div>
-        <h3>
-            Changing Partials
-        </h3>
-        <p>Depending on how fast your airstream flows, and tight your corners are, you can change which partial you're in, and access a different set of notes (kinda like changing your load out, or your hotbar for all you minecraft players).</p>
-        <p>
-            Now it's important to note that these two are not independent variables that independentally affect your partial, but rather their relationship to each other, as changing just the airflow can change volume, while how tight your corners are can change your tone (or even stop you from playing).
-            The best way to think about this is how they interact to affect your lip's ability to vibrate (I'm no scientist so take this with a grain of salt, but I belive this is what makes the inital vibrations which ultimately are altered to produce the sound that comes out of the trombone). The looser the lips and slower the air, the slower the buzz and therefore a slower frequency and therefore a lower note - and vice versa (at least that's how I think it works - again, I'm no scientist).
-         </p>
+            <div id="slider-section">
+                    <input type="range" step="1" id="position-slider" min="1" max="7" value=1>
+                    <p>Position: <span id="position-value">1</span></p>
+            </div>
+            <button id="sound-button" onclick="playSound()">Play</button>
         </section>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
